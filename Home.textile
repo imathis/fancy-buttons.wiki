@@ -6,3 +6,4 @@ h3. Sites using fancy buttons (add yours)
 "http://pointgallium.com":http://pointgallium.com _- work-in-progress by "Chris Lerum":http://twitter.com/chrislerum_
 "http://coopsem.com":http://coopsem.com - by "Tobias Crawley":http://twitter.com/tcrawley
 "http://voyages.fr":http://voyages.fr
+"http://football.kharkov.ua":http://football.kharkov.ua - soccer players social network
