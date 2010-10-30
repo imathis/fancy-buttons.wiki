@@ -3,7 +3,7 @@
 Add your site to the [[Sites List|Sites]]
 
 ## Simple usage
-```CSS
+
     button { @include fancy-button(#2966a8); }
 
     /* Styles all buttons with:
