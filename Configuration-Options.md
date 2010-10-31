@@ -1,4 +1,4 @@
-## External configurations
+## Optional configurations
 Change these variables before you `@include "fancy-buttons";` to change the default behavior of fancy-buttons.
 
 **$fb-gradient-style**  
