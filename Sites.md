@@ -7,3 +7,5 @@
 - [http://coopsem.com](http://coopsem.com) - *by [Tobias Crawley](http://twitter.com/tcrawley)*
 - [http://voyages.fr](http://voyages.fr)
 - [http://football.kharkov.ua](http://football.kharkov.ua) - soccer players social network
+- [Le Mille Bolle Blog](http://www.lemillebolleblog.it) - a blog about Italian sparkling wines
+
