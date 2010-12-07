@@ -4,6 +4,8 @@ Add your site to the [[Sites List|Sites]]
 
 ## Simple usage
 
+    @import "fancy-buttons"
+
     button { @include fancy-button(#2966a8); }
 
     /* Styles all buttons with:
