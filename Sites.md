@@ -1,5 +1,6 @@
 ### Sites using fancy buttons (add yours)
 
+- [Wrangl](http://wrangl.com) - Make sense of both sides of the argument - *by [Stef](http://stef.io)*
 - [quippd](http://quippd.com) - Social news network
 - [http://commonsware.com](http://commonsware.com) - *designed by [Brandon Mathis](http://brandonmathis.com)*
 - [http://getfitslow.com](http://getfitslow.com)
