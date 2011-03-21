@@ -1,9 +1,9 @@
 ### Sites using fancy buttons (add yours)
 
+- [Dudmail.com](http://dudmail.com) - Free disposal email and email forwarding
 - [Wrangl](http://wrangl.com) - Make sense of both sides of the argument - *by [Stef](http://stef.io)*
 - [quippd](http://quippd.com) - Social news network
 - [http://commonsware.com](http://commonsware.com) - *designed by [Brandon Mathis](http://brandonmathis.com)*
-- [http://getfitslow.com](http://getfitslow.com)
 - [http://coopsem.com](http://coopsem.com) - *by [Tobias Crawley](http://twitter.com/tcrawley)*
 - [http://voyages.fr](http://voyages.fr)
 - [http://football.kharkov.ua](http://football.kharkov.ua) - soccer players social network
