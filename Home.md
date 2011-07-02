@@ -15,4 +15,8 @@ Add your site to the [[Sites List|Sites]]
     4. A dark blue border.
     */
 
+## Generic Styling Helper
+
+    fancy-buttons ( color, font-size, border-radius, border-size )
+
 [Screencast](http://brandonmathis.com/projects/fancy-buttons/) | [Live demo](http://brandonmathis.com/projects/fancy-buttons/demo)
