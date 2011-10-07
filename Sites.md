@@ -14,4 +14,4 @@
 - [Keep on Posting](http://keeponposting.com) - Sends you a reminder when you are starting to post less frequently in your blog, twitter account or anything with a feed.
 - [WikiSigns](http://wikisigns.ch) - A art project for draw words as signs.
 - [Rabattkoder](http://www.hittarabattkod.com) - Swedish voucher site
-
+- [SplitGear](https://www.splitgear.com) - Peer-to-peer Camera Rental
