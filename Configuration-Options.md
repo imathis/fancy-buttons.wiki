@@ -1,4 +1,4 @@
-Change these variables before you `@include "fancy-buttons";` to change the default behavior of fancy-buttons.
+Change these variables before you `@import "fancy-buttons";` to change the default behavior of fancy-buttons.
 
 **$fb-gradient-style**  
 Select from glossy (default), matte, or [[custom user defined|Custom Gradients]] gradient styles.
