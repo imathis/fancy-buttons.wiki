@@ -16,3 +16,4 @@
 - [Rabattkoder](http://www.hittarabattkod.com) - Swedish voucher site
 - [SplitGear](https://www.splitgear.com) - Peer-to-peer Camera Rental
 - [aqion](http://www.aqion.de) - German hydrochemistry C++ program
+- [InAJiffy](http://inajiffy.com) - Request, receive, review and compare quotes, all in one place
